@@ -4,7 +4,7 @@ This project demonstrates how to use **OpenSilver** as a frontend for an existin
 
 ## 📋 Overview
 
-OpenSilver is an open-source reimplementation of Silverlight that runs in modern browsers via WebAssembly. This example shows how to integrate an OpenSilver XAML-based frontend with an ASP.NET Core backend API, sharing data models between client and server.
+OpenSilver is an open-source reimplementation of WPF/Silverlight that runs in modern browsers via WebAssembly. This example shows how to integrate an OpenSilver XAML-based frontend with an ASP.NET Core backend API, sharing data models between client and server.
 
 ### Architecture Diagram
 
